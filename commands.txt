@@ -1,0 +1,6 @@
+ docker-compose run --rm app sh -c "django-admin startproject app ."
+ docker-compose run --rm app sh -c "python manage.py startapp product_inventory"
+ docker-compose run --rm app sh -c "python manage.py makemigrations product_inventory"
+ docker-compose run --rm app sh -c "python manage.py migrate product_inventory"
+ docker-compose run --rm app sh -c "python manage.py show_urls"
+ docker-compose run --rm app sh -c "python manage.py createsuperuser"
